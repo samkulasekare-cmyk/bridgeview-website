@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridgeview Business Services | Accounting, HR, staffing and janitorial services in BC</title>
+<meta name="claude:search" content="Website for Bridgeview Business Services, a British Columbia company offering accounting, HR, staffing and janitorial services. Visitors read about each service and contact the business by email. Dark slate hero with a line drawing of a cable-stayed bridge whose four towers name the services.">
+<meta name="description" content="Bridgeview Business Services helps British Columbia businesses with accounting and bookkeeping, HR, staffing and janitorial services, all through one provider.">
+<link rel="canonical" href="https://bridgeviewaccounting.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E3A43'/%3E%3Cpath d='M12 44h40M22 16v32M42 16v32M22 18 8 44M22 18l14 26M42 18 28 44M42 18l14 26' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='14' r='3' fill='%23F2C230'/%3E%3Ccircle cx='42' cy='14' r='3' fill='%23F2C230'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --slate: #1E3A43;
+    --slate-deep: #15292F;
+    --steel: #5C7480;
+    --fog: #EEF2F1;
+    --ink: #142027;
+    --signal: #F2C230;
+    --white: #FFFFFF;
+    --measure: 62ch;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    font-family: "Archivo", system-ui, sans-serif;
+    font-variation-settings: "wdth" 100;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--white);
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+  .wrap { width: min(1160px, 100% - 3rem); margin-inline: auto; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--signal); color: var(--ink); padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { left: 1rem; }
+
+  /* Header */
+  .site-header { background: var(--slate); color: var(--white); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+  .brand { white-space: nowrap; text-decoration: none; font-weight: 750; font-variation-settings: "wdth" 115; font-size: 1.125rem; letter-spacing: .01em; }
+  .brand span { font-weight: 400; opacity: .75; }
+  .site-header nav a { text-decoration: none; margin-left: 1.5rem; font-size: .95rem; opacity: .85; }
+  .site-header nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 640px) { .site-header nav a:not(.nav-contact) { display: none; } .brand { font-size: 1rem; } }
+
+  /* Hero */
+  .hero { background: var(--slate); color: var(--white); padding-top: clamp(2.5rem, 7vw, 5.5rem); overflow: hidden; }
+  .hero h1 {
+    margin: 0;
+    max-width: 17ch;
+    font-size: clamp(2.4rem, 6.2vw, 4.75rem);
+    line-height: 1.02;
+    font-weight: 780;
+    font-variation-settings: "wdth" 120;
+    letter-spacing: -.01em;
+  }
+  .hero p.lede { max-width: 52ch; margin: 1.5rem 0 2rem; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: #D3DEDF; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 700;
+    background: var(--signal); color: var(--ink);
+    padding: .85rem 1.4rem; border-radius: 4px;
+  }
+  .btn:hover { background: #FFD24A; }
+  .hero .quiet { color: #D3DEDF; text-underline-offset: 4px; }
+
+  .bridge { margin-top: clamp(2.5rem, 6vw, 4.5rem); position: relative; }
+  .bridge svg { display: block; width: 100%; height: auto; }
+  .bridge ul {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    background: var(--slate-deep); padding: .2rem 0 1.1rem;
+  }
+  .bridge li { text-align: center; }
+  .bridge li a {
+    display: inline-block; text-decoration: none;
+    font-weight: 700; font-variation-settings: "wdth" 110;
+    font-size: clamp(.78rem, 1.5vw, 1.05rem);
+    padding: .35rem .6rem; color: var(--white);
+    border-bottom: 2px solid transparent;
+  }
+  .bridge li a:hover { border-bottom-color: var(--signal); }
+
+  /* Sections */
+  section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+  h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+    line-height: 1.1; font-weight: 760;
+    font-variation-settings: "wdth" 115;
+    color: var(--slate);
+  }
+  .intro { max-width: var(--measure); color: #33464E; margin: 0 0 2.5rem; }
+
+  .service {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 1rem 3rem; padding-block: 2.25rem;
+    border-top: 1px solid #C9D4D6;
+    scroll-margin-top: 1rem;
+  }
+  .service:last-child { border-bottom: 1px solid #C9D4D6; }
+  .service h3 {
+    margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.15;
+    font-weight: 740; font-variation-settings: "wdth" 112; color: var(--slate);
+  }
+  .service p { margin: 0 0 1rem; max-width: var(--measure); }
+  .service ul { margin: 0; padding-left: 1.15rem; max-width: var(--measure); color: #33464E; }
+  .service li { margin-bottom: .3rem; }
+  .service li::marker { color: var(--steel); }
+  @media (max-width: 760px) { .service { grid-template-columns: 1fr; } }
+
+  .one-provider { background: var(--fog); }
+  .one-provider .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; margin-top: 2rem; }
+  .one-provider h3 { margin: 0 0 .4rem; font-size: 1.15rem; font-weight: 720; color: var(--slate); }
+  .one-provider p { margin: 0; color: #33464E; }
+  @media (max-width: 760px) { .one-provider .cols { grid-template-columns: 1fr; } }
+
+  .contact { background: var(--slate-deep); color: var(--white); }
+  .contact h2 { color: var(--white); }
+  .contact .intro { color: #C3D0D2; }
+  .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem; }
+  .contact-item h3 { margin: 0 0 .35rem; font-size: 1rem; font-weight: 600; color: #C3D0D2; }
+  .contact-item a.big {
+    font-size: clamp(1.2rem, 2.6vw, 1.75rem); font-weight: 720;
+    font-variation-settings: "wdth" 108; text-underline-offset: 6px;
+    text-decoration-color: var(--signal); word-break: break-word;
+  }
+  .contact-item p { margin: .5rem 0 0; color: #C3D0D2; }
+  @media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
+
+  footer { background: var(--slate-deep); color: #9FB2B6; font-size: .9rem; border-top: 1px solid #2C4A53; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.5rem; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Bridgeview <span>Business Services</span></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#why">Why Bridgeview</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <h1>Your books, your people and your building, handled by one team.</h1>
+      <p class="lede">Bridgeview helps British Columbia businesses with accounting, HR, staffing and janitorial services, so you deal with one provider instead of four.</p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:info@bridgeviewaccounting.com?subject=Enquiry%20from%20website">Email us</a>
+        <a class="quiet" href="#services">See what we do</a>
+      </div>
+    </div>
+
+    <div class="bridge">
+      <svg viewBox="0 0 1200 232" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet">
+        <g stroke="#FFFFFF" stroke-linecap="round" fill="none">
+          <!-- cables -->
+          <g stroke-width="1.4" opacity=".55">
+            <path d="M150 52 30 162M150 52 70 162M150 52 110 162M150 52 190 162M150 52 230 162M150 52 270 162"/>
+            <path d="M450 52 330 162M450 52 370 162M450 52 410 162M450 52 490 162M450 52 530 162M450 52 570 162"/>
+            <path d="M750 52 630 162M750 52 670 162M750 52 710 162M750 52 790 162M750 52 830 162M750 52 870 162"/>
+            <path d="M1050 52 930 162M1050 52 970 162M1050 52 1010 162M1050 52 1090 162M1050 52 1130 162M1050 52 1170 162"/>
+          </g>
+          <!-- towers -->
+          <g stroke-width="6">
+            <path d="M150 40v150M450 40v150M750 40v150M1050 40v150"/>
+          </g>
+          <!-- deck -->
+          <path d="M0 164h1200" stroke-width="5"/>
+        </g>
+        <!-- tower lights -->
+        <g fill="#F2C230">
+          <circle cx="150" cy="34" r="5"/><circle cx="450" cy="34" r="5"/>
+          <circle cx="750" cy="34" r="5"/><circle cx="1050" cy="34" r="5"/>
+        </g>
+        <!-- water -->
+        <rect x="0" y="192" width="1200" height="40" fill="#15292F"/>
+        <path d="M0 192h1200" stroke="#2C4A53" stroke-width="2"/>
+      </svg>
+      <ul aria-label="Our services">
+        <li><a href="#accounting">Accounting</a></li>
+        <li><a href="#hr">HR</a></li>
+        <li><a href="#staffing">Staffing</a></li>
+        <li><a href="#janitorial">Janitorial</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <p class="intro">Pick one service or combine them. Every client gets a single point of contact and one monthly invoice.</p>
+
+      <article class="service" id="accounting">
+        <h3>Accounting and bookkeeping</h3>
+        <div>
+          <p>Accurate books every month, so you always know where your business stands and year-end is never a scramble.</p>
+          <ul>
+            <li>Monthly bookkeeping and bank reconciliations</li>
+            <li>GST/HST and PST filings</li>
+            <li>Payroll, T4s and remittances</li>
+            <li>Financial statements and management reporting</li>
+            <li>Cloud accounting setup and clean-up</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="hr">
+        <h3>Human resources</h3>
+        <div>
+          <p>Practical HR support for businesses that don't have an HR department, from the first hire to the hard conversations.</p>
+          <ul>
+            <li>Employment contracts, offer letters and job descriptions</li>
+            <li>Employee handbooks and workplace policies</li>
+            <li>Onboarding, records and performance reviews</li>
+            <li>Guidance on BC employment standards and WorkSafeBC</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="staffing">
+        <h3>Staffing</h3>
+        <div>
+          <p>Reliable people when you need them, whether that's cover for a busy season or a permanent addition to your team.</p>
+          <ul>
+            <li>Temporary and contract staff</li>
+            <li>Permanent recruitment</li>
+            <li>Screening, reference checks and interviews</li>
+            <li>Office, administrative and general labour roles</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="janitorial">
+        <h3>Janitorial</h3>
+        <div>
+          <p>Clean, well-kept workplaces on a schedule that suits your business, with crews you can count on.</p>
+          <ul>
+            <li>Daily, weekly or custom office cleaning</li>
+            <li>Commercial and retail spaces</li>
+            <li>Floor care, washrooms and kitchens</li>
+            <li>Move-in, move-out and one-time deep cleans</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="one-provider" id="why">
+    <div class="wrap">
+      <h2>Why one provider works</h2>
+      <p class="intro">Running a small business means juggling a lot of vendors. Bridgeview brings the back office and the building together.</p>
+      <div class="cols">
+        <div>
+          <h3>One contact</h3>
+          <p>Questions about payroll, a new hire or the cleaning schedule all go to the same person.</p>
+        </div>
+        <div>
+          <h3>Fewer gaps</h3>
+          <p>When your staffing, HR and payroll are handled together, nothing falls between providers.</p>
+        </div>
+        <div>
+          <h3>Local and experienced</h3>
+          <p>Serving BC businesses since 2013, with hands-on accounting experience at companies of every size.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Talk to us</h2>
+      <p class="intro">Tell us what you need and we'll get back to you within one business day.</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <h3>Email</h3>
+          <a class="big" href="mailto:info@bridgeviewaccounting.com?subject=Enquiry%20from%20website">info@bridgeviewaccounting.com</a>
+        </div>
+        <div class="contact-item">
+          <h3>Service area</h3>
+          <p style="margin-top:0;font-size:1.15rem;color:#fff">Businesses across British Columbia</p>
+          <!-- Add the business phone number here once the phone line is set up -->
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="year">2026</span> Bridgeview Business Services. British Columbia, Canada.</p>
+    <p><a href="mailto:info@bridgeviewaccounting.com">info@bridgeviewaccounting.com</a></p>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
