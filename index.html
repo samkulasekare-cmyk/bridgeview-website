@@ -123,8 +123,13 @@
   .team h3 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 740; font-variation-settings: "wdth" 112; color: var(--slate); }
   .team .role { margin: .2rem 0 1rem; color: var(--steel); font-weight: 600; }
   .team p { margin: 0 0 1rem; max-width: var(--measure); }
-  .team { padding-top: 0; }
   @media (max-width: 760px) { .team .people { grid-template-columns: 1fr; } }
+  .industries { background: var(--fog); }
+  .industries .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 2.5rem; margin-top: 2rem; }
+  .industries h3 { margin: 0 0 .4rem; font-size: 1.15rem; font-weight: 720; color: var(--slate); padding-top: .9rem; border-top: 3px solid var(--slate); }
+  .industries p { margin: 0; color: #33464E; }
+  @media (max-width: 900px) { .industries .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .industries .grid { grid-template-columns: 1fr; } }
   .one-provider { background: var(--fog); }
   .one-provider .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; margin-top: 2rem; }
   .one-provider h3 { margin: 0 0 .4rem; font-size: 1.15rem; font-weight: 720; color: var(--slate); }
@@ -157,6 +162,7 @@
     <a class="brand" href="#top">Bridgeview <span>Accounting</span></a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
       <a href="#team">About</a>
       <a href="#why">How we work</a>
       <a class="nav-contact" href="#contact">Contact</a>
@@ -301,15 +307,40 @@
     </div>
   </section>
 
+  <section class="industries" id="industries">
+    <div class="wrap">
+      <h2>Industries we know</h2>
+      <p class="intro">Bridgeview Accounting began in 2013. Since then we've provided accounting services to businesses in four industries, each with its own way of running the numbers.</p>
+      <div class="grid">
+        <div>
+          <h3>Waste and recycling</h3>
+          <p>Haulers, transfer stations and recycling operations, with fleet and equipment costs, commodity revenue and multi-site reporting.</p>
+        </div>
+        <div>
+          <h3>Technology</h3>
+          <p>Software and tech companies, with recurring revenue, project costing and reporting for owners and investors.</p>
+        </div>
+        <div>
+          <h3>Medical</h3>
+          <p>Clinics and health practices, with billing reconciliations, practitioner payments and payroll.</p>
+        </div>
+        <div>
+          <h3>Senior living</h3>
+          <p>Residences and care operators, with resident billing, staffing-heavy payroll and budgets across locations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="team" id="team">
     <div class="wrap">
       <h2>Your accountant</h2>
             <div class="people">
         <div>
           <h3>Sam Kulasekare</h3>
-          <p class="role">Accounting, bookkeeping and tax planning</p>
+          <p class="role">Accounting, bookkeeping, payroll and tax planning</p>
           <p>Sam has more than a decade of hands-on accounting experience in British Columbia, from staff accountant to corporate controller. Sam handles your day-to-day books, AP, AR and payroll, financial statements and tax planning, and is your main point of contact at Bridgeview.</p>
-          <p>Sam's background covers month-end and year-end close, financial reporting for multi-entity businesses and moving companies onto new accounting systems such as Business Central and NetSuite, with a particular depth in the waste, recycling and environmental services sector.</p>
+          <p>Sam's background covers month-end and year-end close, financial reporting for multi-entity businesses and moving companies onto new accounting systems such as Business Central and NetSuite, with experience across waste and recycling, technology, medical and senior living organizations.</p>
         </div>
       </div>
     </div>
