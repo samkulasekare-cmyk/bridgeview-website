@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bridgeview Accounting | Accounting, bookkeeping and tax planning in BC</title>
-<meta name="claude:search" content="Website for Bridgeview Accounting, a British Columbia firm offering accounting, bookkeeping and tax planning services. Visitors read about each service and contact the firm by email. Dark slate hero with a line drawing of a cable-stayed bridge whose three towers name the services.">
-<meta name="description" content="Bridgeview Accounting helps British Columbia businesses with accounting, bookkeeping and tax planning.">
+<title>Bridgeview Accounting | Accounting, bookkeeping, tax and systems in BC</title>
+<meta name="claude:search" content="Website for Bridgeview Accounting, a British Columbia firm offering accounting, bookkeeping, financial reporting, tax planning, and accounting systems and AI services. Visitors read about each service and contact the firm by email. Dark slate hero with a line drawing of a cable-stayed bridge whose five towers name the services.">
+<meta name="description" content="Bridgeview Accounting helps British Columbia businesses with accounting, bookkeeping, financial reporting packages, tax planning, Business Central migrations and AI integration.">
 <link rel="canonical" href="https://bridgeviewaccounting.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E3A43'/%3E%3Cpath d='M12 44h40M22 16v32M42 16v32M22 18 8 44M22 18l14 26M42 18 28 44M42 18l14 26' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='14' r='3' fill='%23F2C230'/%3E%3Ccircle cx='42' cy='14' r='3' fill='%23F2C230'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,7 +74,7 @@
   .bridge svg { display: block; width: 100%; height: auto; }
   .bridge ul {
     list-style: none; margin: 0; padding: 0;
-    display: grid; grid-template-columns: repeat(3, 1fr);
+    display: grid; grid-template-columns: repeat(5, 1fr);
     background: var(--slate-deep); padding: .2rem 0 1.1rem;
   }
   .bridge li { text-align: center; }
@@ -86,6 +86,7 @@
     border-bottom: 2px solid transparent;
   }
   .bridge li a:hover { border-bottom-color: var(--signal); }
+  @media (max-width: 560px) { .bridge li a { font-size: .68rem; padding: .3rem .1rem; } }
 
   /* Sections */
   section { padding-block: clamp(3.5rem, 8vw, 6rem); }
@@ -167,7 +168,7 @@
   <div class="hero" id="top">
     <div class="wrap">
       <h1>Clear books and smarter taxes for BC businesses.</h1>
-      <p class="lede">Bridgeview Accounting helps British Columbia businesses keep accurate records, stay on top of their filings and pay no more tax than they owe.</p>
+      <p class="lede">Bridgeview Accounting helps British Columbia businesses keep accurate records, report with confidence, pay no more tax than they owe and get more out of their accounting systems.</p>
       <div class="cta-row">
         <a class="btn" href="mailto:info@bridgeviewaccounting.com?subject=Enquiry%20from%20website">Email us</a>
         <a class="quiet" href="#services">See what we do</a>
@@ -179,20 +180,22 @@
         <g stroke="#FFFFFF" stroke-linecap="round" fill="none">
           <!-- cables -->
           <g stroke-width="1.4" opacity=".55">
-            <path d="M200 52 40 162M200 52 80 162M200 52 120 162M200 52 160 162M200 52 240 162M200 52 280 162M200 52 320 162M200 52 360 162"/>
-            <path d="M600 52 440 162M600 52 480 162M600 52 520 162M600 52 560 162M600 52 640 162M600 52 680 162M600 52 720 162M600 52 760 162"/>
-            <path d="M1000 52 840 162M1000 52 880 162M1000 52 920 162M1000 52 960 162M1000 52 1040 162M1000 52 1080 162M1000 52 1120 162M1000 52 1160 162"/>
+            <path d="M120 52 20 162M120 52 50 162M120 52 80 162M120 52 160 162M120 52 190 162M120 52 220 162"/>
+            <path d="M360 52 260 162M360 52 290 162M360 52 320 162M360 52 400 162M360 52 430 162M360 52 460 162"/>
+            <path d="M600 52 500 162M600 52 530 162M600 52 560 162M600 52 640 162M600 52 670 162M600 52 700 162"/>
+            <path d="M840 52 740 162M840 52 770 162M840 52 800 162M840 52 880 162M840 52 910 162M840 52 940 162"/>
+            <path d="M1080 52 980 162M1080 52 1010 162M1080 52 1040 162M1080 52 1120 162M1080 52 1150 162M1080 52 1180 162"/>
           </g>
           <!-- towers -->
           <g stroke-width="6">
-            <path d="M200 40v150M600 40v150M1000 40v150"/>
+            <path d="M120 40v150M360 40v150M600 40v150M840 40v150M1080 40v150"/>
           </g>
           <!-- deck -->
           <path d="M0 164h1200" stroke-width="5"/>
         </g>
         <!-- tower lights -->
         <g fill="#F2C230">
-          <circle cx="200" cy="34" r="5"/><circle cx="600" cy="34" r="5"/><circle cx="1000" cy="34" r="5"/>
+          <circle cx="120" cy="34" r="5"/><circle cx="360" cy="34" r="5"/><circle cx="600" cy="34" r="5"/><circle cx="840" cy="34" r="5"/><circle cx="1080" cy="34" r="5"/>
         </g>
         <!-- water -->
         <rect x="0" y="192" width="1200" height="40" fill="#15292F"/>
@@ -201,7 +204,9 @@
       <ul aria-label="Our services">
         <li><a href="#accounting">Accounting</a></li>
         <li><a href="#bookkeeping">Bookkeeping</a></li>
+        <li><a href="#reporting">Reporting</a></li>
         <li><a href="#tax">Tax planning</a></li>
+        <li><a href="#systems">Systems &amp; AI</a></li>
       </ul>
     </div>
   </div>
@@ -218,7 +223,7 @@
           <ul>
             <li>Monthly, quarterly and year-end financial statements</li>
             <li>Year-end adjustments and working papers for your tax return</li>
-            <li>Management reports and budget-to-actual reviews</li>
+            <li>Accrual, prepaid and fixed asset schedules</li>
             <li>Accounting system setup, clean-up and catch-up work</li>
           </ul>
         </div>
@@ -237,6 +242,20 @@
         </div>
       </article>
 
+      <article class="service" id="reporting">
+        <h3>Financial reporting packages</h3>
+        <div>
+          <p>Clear, consistent reporting packages for owners, boards, lenders and investors, ready on a set schedule every month or quarter.</p>
+          <ul>
+            <li>Income statement, balance sheet and cash flow with comparatives</li>
+            <li>Budget-to-actual variance analysis and commentary</li>
+            <li>KPI summaries tailored to your business</li>
+            <li>Lender and covenant reporting</li>
+            <li>Consolidated packages for multi-entity groups</li>
+          </ul>
+        </div>
+      </article>
+
       <article class="service" id="tax">
         <h3>Tax planning</h3>
         <div>
@@ -246,6 +265,20 @@
             <li>Year-round tax planning for businesses and their owners</li>
             <li>Incorporation and business structure advice</li>
             <li>Help responding to CRA letters and reviews</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service" id="systems">
+        <h3>Systems and AI</h3>
+        <div>
+          <p>Get more out of your accounting software, whether that means moving to Microsoft Dynamics 365 Business Central or putting AI to work in the system you already have.</p>
+          <ul>
+            <li>Migrations to Business Central from QuickBooks, Sage and other systems</li>
+            <li>Chart of accounts redesign, data mapping and historical data conversion</li>
+            <li>Testing, parallel runs, go-live support and user training</li>
+            <li>AI integration into existing accounting systems to automate invoice capture, coding and reconciliations</li>
+            <li>AI-assisted reporting and month-end workflows, set up with sensible controls</li>
           </ul>
         </div>
       </article>
@@ -261,7 +294,7 @@
           <h3>Sam Kulasekare</h3>
           <p class="role">Accounting, bookkeeping and tax planning</p>
           <p>Sam has more than a decade of hands-on accounting experience in British Columbia, from staff accountant to corporate controller. Sam handles your day-to-day books, financial statements and tax planning, and is your main point of contact at Bridgeview.</p>
-          <p>Sam's background covers month-end and year-end close, financial reporting for multi-entity businesses and moving companies onto new accounting systems such as NetSuite, with a particular depth in the waste, recycling and environmental services sector.</p>
+          <p>Sam's background covers month-end and year-end close, financial reporting for multi-entity businesses and moving companies onto new accounting systems such as Business Central and NetSuite, with a particular depth in the waste, recycling and environmental services sector.</p>
         </div>
       </div>
     </div>
