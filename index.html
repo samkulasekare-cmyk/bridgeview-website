@@ -121,7 +121,8 @@
   @media (max-width: 760px) { .service { grid-template-columns: 1fr; } }
 
 
-  .team .people { margin-top: 1.5rem; }
+  .team .people { margin-top: 1.5rem; display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 1.5rem 3rem; align-items: center; }
+  .team img { display: block; width: 100%; max-width: 320px; height: auto; border-radius: 12px; }
   .team h3 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 740; font-variation-settings: "wdth" 112; color: var(--slate); }
   .team .role { margin: .2rem 0 1rem; color: var(--steel); font-weight: 600; }
   .team p { margin: 0 0 1rem; max-width: var(--measure); }
@@ -339,11 +340,13 @@
     <div class="wrap">
       <h2>Your accountant</h2>
             <div class="people">
+        <img src="sam-kulasekare.jpg" width="320" height="320" loading="lazy" alt="Sam Kulasekare">
         <div>
           <h3>Sam Kulasekare</h3>
           <p class="role">Accounting, bookkeeping, payroll and tax planning</p>
-          <p>Sam has more than a decade of hands-on accounting experience in British Columbia, from staff accountant to corporate controller. Sam handles your day-to-day books, AP, AR and payroll, financial statements and tax planning, and is your main point of contact at Bridgeview.</p>
+          <p>Sam has more than 15 years of hands-on accounting experience in Canada and the United States, from bookkeeper to corporate controller. Sam handles your day-to-day books, AP, AR and payroll, financial statements and tax planning, and is your main point of contact at Bridgeview.</p>
           <p>Sam's background covers month-end and year-end close, financial reporting for multi-entity businesses and moving companies onto new accounting systems such as Business Central and NetSuite, with experience across waste and recycling, technology, medical and senior living organizations.</p>
+          <p>He has led month-end close for a company with 12 locations, prepared budgets and 13-week cash forecasts, and coordinated year-end audits. Sam is a CPA Canada student member and a Certified Professional Bookkeeper.</p>
         </div>
       </div>
     </div>
